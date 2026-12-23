@@ -1,0 +1,1 @@
+ YouTube Shorts from your videos. Features: blurred background, no excessive zoom, audio keep/remove option, auto metadata (title, description, hashtags). Support / Donate: PayPal link here. Status: in progress; files and final code will be added later.
