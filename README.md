@@ -37,7 +37,7 @@ Shorts Builder is a personal independent project. Features and capabilities are 
 
 If you find this project interesting and would like to support its development, you can contribute through PayPal.
 
-\<p align="center">   \<a href="[https://paypal.me/olgansoul](https://paypal.me/olgansoul)">     \<img src="[https://img.shields.io/badge/💛%20Support%20Shorts%20Builder-FFDD00?style=for-the-badge&logo=paypal&logoColor=003087](https://img.shields.io/badge/💛%20Support%20Shorts%20Builder-FFDD00?style=for-the-badge\&logo=paypal\&logoColor=003087)" alt="Support Shorts Builder via PayPal"/>   \</a> \</p>
+[![💛 Support Shorts Builder](https://img.shields.io/badge/💛-Support%20via%20PayPal-FFDD00?style=for-the-badge&logo=paypal&logoColor=003087)](https://paypal.me/olgansoul)
 
 ## License
 
