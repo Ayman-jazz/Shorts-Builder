@@ -1,36 +1,37 @@
-![Shorts Builder Banner](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/banner.png.png)
-
-![Shorts Builder Interface](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/home-screen.webp)
+# Shorts Builder
 
 [![Python Check](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml/badge.svg)](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml)
 
-# Shorts Builder
+![Shorts Builder Banner](https://raw.githubusercontent.com/Ayman-jazz/Shorts-Builder/main/banner.png.png)
 
-### Turn Long Videos into YouTube Shorts
+**Turn Long Videos into YouTube Shorts**
 
-Shorts Builder is an independent software project designed to simplify the creation of short-form videos from longer video content.
+Simplify short-form video creation with AI-assisted workflows, peak moment detection, and flexible video processing.
 
-The application combines local video processing with AI-assisted tools to help users detect interesting moments, create vertical clips, and prepare content for platforms such as YouTube Shorts.
+**Project Status:** In Development
 
-**Project Status: In Development**
+---
 
 ## Overview
 
-Shorts Builder aims to make short-form video creation easier through an accessible workflow that combines video processing, automated analysis, and AI-assisted features.
+Shorts Builder is a Python-based desktop-oriented application designed to help transform long videos into short-form content suitable for platforms such as YouTube Shorts.
 
-The project is being developed with a focus on local processing, flexibility, and continuous improvement.
+The project focuses on making video selection, editing, and short creation easier through a flexible workflow.
 
 ## Features
 
-- **Video Processing:** Work with longer videos and create shorter clips.
-- **AI-Assisted Analysis:** Use local AI models to assist with video analysis.
-- **Shorts Creation:** Generate vertical videos suitable for short-form platforms.
-- **Peak Moment Detection:** Identify potential interesting moments in video content.
-- **Manual & Automatic Workflows:** Support different approaches to selecting video segments.
-- **Metadata Generation:** Assist in preparing titles, descriptions, and hashtags.
-- **Local Processing:** Keep processing local whenever possible.
+- Upload videos or provide YouTube video URLs.
+- Detect potential peak moments in videos.
+- Create short-form clips from longer videos.
+- Automatic and manual clip selection workflows.
+- Vertical video output for short-form platforms.
+- AI-assisted video processing.
+- Generate relevant metadata for Shorts.
+- Local video processing.
 
-Features and workflows are subject to change as development continues.
+## Screenshots
+
+![Shorts Builder Home Screen](https://raw.githubusercontent.com/Ayman-jazz/Shorts-Builder/main/home-screen.webp)
 
 ## Technologies
 
@@ -38,49 +39,43 @@ Features and workflows are subject to change as development continues.
 - Streamlit
 - FFmpeg
 - Ollama
-- Qwen 2.5
-- yt-dlp
+- AI-assisted video analysis
 
 ## Installation
 
 ### Requirements
 
-Before running Shorts Builder, make sure you have:
-
 - Python 3.14
 - FFmpeg
 - Ollama
-- The required Python packages listed in `requirements.txt`
 
 ### Setup
 
-Clone the repository:
+1. Clone the repository:
 
-```bash
-git clone https://github.com/Ayman-jazz/Shorts-Builder.git
-```
+   ```bash
+   git clone https://github.com/Ayman-jazz/Shorts-Builder.git
+   ```
 
-Open the project folder:
+2. Open the project folder:
 
-```bash
-cd Shorts-Builder
-```
+   ```bash
+   cd Shorts-Builder
+   ```
 
-Install the required dependencies:
+3. Install dependencies:
 
-```bash
-pip install -r requirements.txt
-```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
-Make sure FFmpeg and Ollama are installed and configured.
+4. Run the application:
 
-Start the application:
+   ```bash
+   streamlit run main.py
+   ```
 
-```bash
-streamlit run main.py
-```
-
-Open the local URL displayed in your terminal.
+You can also use `run.bat` on Windows to launch the application.
 
 ## Project Goals
 
@@ -89,22 +84,34 @@ Open the local URL displayed in your terminal.
 - Explore practical AI-assisted video workflows.
 - Generate relevant metadata for short videos.
 - Provide a flexible and user-friendly experience.
-- Keep processing local whenever possible.
+- Keep processing local where possible.
 
 ## Project Status
 
-**In Development**
+Shorts Builder is currently under active development.
 
-Shorts Builder is an independent personal project. Features and capabilities are actively being developed, tested, and improved.
+Features and workflows may change as the project evolves. Contributions, feedback, and suggestions are welcome.
+
+## Contributing
+
+Contributions are welcome.
+
+Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+
+For bug reports and feature requests, use the repository's [Issues](https://github.com/Ayman-jazz/Shorts-Builder/issues) page.
+
+For discussions and questions, visit [GitHub Discussions](https://github.com/Ayman-jazz/Shorts-Builder/discussions).
 
 ## Support the Project
 
-If you find Shorts Builder useful and would like to support its development, you can do so through Ko-fi or PayPal.
+If you find Shorts Builder useful and would like to support its development:
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/emarkethub)
 
-[Support via PayPal](https://paypal.me/olgansoul)
+[![Support via PayPal](https://img.shields.io/badge/Support-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/olgansoul)
 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Ayman Jazz
