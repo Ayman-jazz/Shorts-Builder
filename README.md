@@ -3,6 +3,7 @@
 [![Shorts Builder Banner](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/banner.png.png)](https://github.com/Ayman-jazz/Shorts-Builder/blob/main/banner.png.png)
 
 [![Shorts Builder Interface](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/home-screen.webp)](https://github.com/Ayman-jazz/Shorts-Builder/blob/main/home-screen.webp)
+[![Python Check](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml/badge.svg)](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml)
 
 ### Turn Long Videos into YouTube Shorts
 
