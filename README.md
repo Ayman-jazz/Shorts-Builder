@@ -1,6 +1,9 @@
 # Shorts Builder
-https://github.com/Ayman-jazz/Shorts-Builder/blob/main/banner.png.png
-https://github.com/Ayman-jazz/Shorts-Builder/blob/main/home-screen.webp
+
+[![Shorts Builder Banner](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/banner.png.png)](https://github.com/Ayman-jazz/Shorts-Builder/blob/main/banner.png.png)
+
+[![Shorts Builder Interface](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/home-screen.webp)](https://github.com/Ayman-jazz/Shorts-Builder/blob/main/home-screen.webp)
+
 ### Turn Long Videos into YouTube Shorts
 
 Shorts Builder is an independent software project designed to simplify the creation of short-form videos from longer video content.
@@ -100,4 +103,4 @@ If you find this project interesting and would like to support its development, 
 
 ## License
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
