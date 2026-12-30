@@ -1,4 +1,5 @@
 # Shorts Builder
+![Shorts Builder Banner](banner.png)
 
 ### Turn Long Videos into YouTube Shorts
 
