@@ -1,9 +1,10 @@
-# Shorts Builder
+![Shorts Builder Banner](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/banner.png.png)
 
-[![Shorts Builder Banner](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/banner.png.png)](https://github.com/Ayman-jazz/Shorts-Builder/blob/main/banner.png.png)
+![Shorts Builder Interface](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/home-screen.webp)
 
-[![Shorts Builder Interface](https://github.com/Ayman-jazz/Shorts-Builder/raw/main/home-screen.webp)](https://github.com/Ayman-jazz/Shorts-Builder/blob/main/home-screen.webp)
 [![Python Check](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml/badge.svg)](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml)
+
+# Shorts Builder
 
 ### Turn Long Videos into YouTube Shorts
 
@@ -29,7 +30,7 @@ The project is being developed with a focus on local processing, flexibility, an
 - **Metadata Generation:** Assist in preparing titles, descriptions, and hashtags.
 - **Local Processing:** Keep processing local whenever possible.
 
-*Features and workflows are subject to change as development continues.*
+Features and workflows are subject to change as development continues.
 
 ## Technologies
 
@@ -53,33 +54,33 @@ Before running Shorts Builder, make sure you have:
 
 ### Setup
 
-1. Clone the repository:
+Clone the repository:
 
-   ```bash
-   git clone https://github.com/Ayman-jazz/Shorts-Builder.git
-   ```
+```bash
+git clone https://github.com/Ayman-jazz/Shorts-Builder.git
+```
 
-2. Open the project folder:
+Open the project folder:
 
-   ```bash
-   cd Shorts-Builder
-   ```
+```bash
+cd Shorts-Builder
+```
 
-3. Install the required dependencies:
+Install the required dependencies:
 
-   ```bash
-   pip install -r requirements.txt
-   ```
+```bash
+pip install -r requirements.txt
+```
 
-4. Make sure FFmpeg and Ollama are installed and configured.
+Make sure FFmpeg and Ollama are installed and configured.
 
-5. Start the application:
+Start the application:
 
-   ```bash
-   streamlit run main.py
-   ```
+```bash
+streamlit run main.py
+```
 
-6. Open the local URL displayed in your terminal.
+Open the local URL displayed in your terminal.
 
 ## Project Goals
 
@@ -98,9 +99,11 @@ Shorts Builder is an independent personal project. Features and capabilities are
 
 ## Support the Project
 
-If you find this project interesting and would like to support its development, you can contribute through PayPal.
+If you find Shorts Builder useful and would like to support its development, you can do so through Ko-fi or PayPal.
 
-[💛 Support Shorts Builder](https://paypal.me/olgansoul)
+[![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/emarkethub)
+
+[Support via PayPal](https://paypal.me/olgansoul)
 
 ## License
 
