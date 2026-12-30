@@ -14,7 +14,7 @@ Simplify short-form video creation with AI-assisted workflows, peak moment detec
 
 ## Overview
 
-Shorts Builder is a Python-based desktop-oriented application designed to help transform long videos into short-form content suitable for platforms such as YouTube Shorts.
+Shorts Builder is a Python-based application designed to help transform long videos into short-form content suitable for platforms such as YouTube Shorts.
 
 The project focuses on making video selection, editing, and short creation easier through a flexible workflow.
 
@@ -107,7 +107,6 @@ For discussions and questions, visit [GitHub Discussions](https://github.com/Aym
 If you find Shorts Builder useful and would like to support its development:
 
 [![Support on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/emarkethub)
-
 [![Support via PayPal](https://img.shields.io/badge/Support-PayPal-0070BA?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/olgansoul)
 
 ## License
