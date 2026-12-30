@@ -2,13 +2,19 @@
 
 [![Python Check](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml/badge.svg)](https://github.com/Ayman-jazz/Shorts-Builder/actions/workflows/python-check.yml)
 
-![Shorts Builder Banner](https://raw.githubusercontent.com/Ayman-jazz/Shorts-Builder/main/banner.png.png)
-
 **Turn Long Videos into YouTube Shorts**
 
 Simplify short-form video creation with AI-assisted workflows, peak moment detection, and flexible video processing.
 
 **Project Status:** In Development
+
+---
+
+## Project Images
+
+![Shorts Builder Banner](https://raw.githubusercontent.com/Ayman-jazz/Shorts-Builder/main/banner.png.png)
+
+![Shorts Builder Home Screen](https://raw.githubusercontent.com/Ayman-jazz/Shorts-Builder/main/home-screen.webp)
 
 ---
 
@@ -28,10 +34,6 @@ The project focuses on making video selection, editing, and short creation easie
 - AI-assisted video processing.
 - Generate relevant metadata for Shorts.
 - Local video processing.
-
-## Screenshots
-
-![Shorts Builder Home Screen](https://raw.githubusercontent.com/Ayman-jazz/Shorts-Builder/main/home-screen.webp)
 
 ## Technologies
 
